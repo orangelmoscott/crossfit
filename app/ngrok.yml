@@ -1,0 +1,8 @@
+version: 3
+agent:
+  authtoken: 39LwFBQUlf7MW3NDBiynsWr7Gd6_swG32JeWgPjpTVPdP4Rh
+
+tunnels:
+  crossfit-app:
+    proto: http
+    addr: 3000
